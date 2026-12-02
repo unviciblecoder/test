@@ -115,7 +115,7 @@
         "protocol": "blackhole"
       }
     ],
-    "remarks": "🇷🇺🏳️ 1 - Россия 0/50.00 GB"
+    "remarks": "🇷🇺🏳️ 1 - Россия 15.68/50.00 GB"
   },
   {
     "dns": {
@@ -214,7 +214,7 @@
         "protocol": "blackhole"
       }
     ],
-    "remarks": "🇳🇱🏳️ 1.1 - Нидерланды 0/50.00 GB"
+    "remarks": "🇳🇱🏳️ 1.1 - Нидерланды 15.68/50.00 GB"
   },
   {
     "dns": {
@@ -313,7 +313,7 @@
         "protocol": "blackhole"
       }
     ],
-    "remarks": "🇵🇱🏳️ 1.2 - Польша 0/50.00 GB"
+    "remarks": "🇵🇱🏳️ 1.2 - Польша 15.68/50.00 GB"
   },
   {
     "dns": {
@@ -431,7 +431,7 @@
         "protocol": "blackhole"
       }
     ],
-    "remarks": "🇫🇷🏳️ 1.2 - Франция 0/50.00 GB"
+    "remarks": "🇫🇷🏳️ 1.2 - Франция 15.68/50.00 GB"
   },
   {
     "dns": {
@@ -530,7 +530,7 @@
         "protocol": "blackhole"
       }
     ],
-    "remarks": "🇺🇸🏳️ 1.3 - США 0/50.00 GB"
+    "remarks": "🇺🇸🏳️ 1.3 - США 15.68/50.00 GB"
   },
   {
     "dns": {
@@ -629,7 +629,7 @@
         "protocol": "blackhole"
       }
     ],
-    "remarks": "🇧🇬🏳️ 1.4 - Болгария 0/50.00 GB"
+    "remarks": "🇧🇬🏳️ 1.4 - Болгария 15.68/50.00 GB"
   },
   {
     "dns": {
@@ -747,7 +747,7 @@
         "protocol": "blackhole"
       }
     ],
-    "remarks": "🇷🇺🏳️ 2 - Россия 0/50.00 GB"
+    "remarks": "🇷🇺🏳️ 2 - Россия 15.68/50.00 GB"
   },
   {
     "dns": {
@@ -846,7 +846,7 @@
         "protocol": "blackhole"
       }
     ],
-    "remarks": "🇳🇱🏳️ 2.1 - Нидерланды 0/50.00 GB"
+    "remarks": "🇳🇱🏳️ 2.1 - Нидерланды 15.68/50.00 GB"
   },
   {
     "dns": {
@@ -945,7 +945,7 @@
         "protocol": "blackhole"
       }
     ],
-    "remarks": "🇵🇱🏳️ 2.2 - Польша 0/50.00 GB"
+    "remarks": "🇵🇱🏳️ 2.2 - Польша 15.68/50.00 GB"
   },
   {
     "dns": {
@@ -1044,7 +1044,7 @@
         "protocol": "blackhole"
       }
     ],
-    "remarks": "🇺🇸🏳️ 2.3 - США 0/50.00 GB"
+    "remarks": "🇺🇸🏳️ 2.3 - США 15.68/50.00 GB"
   },
   {
     "dns": {
@@ -1162,7 +1162,7 @@
         "protocol": "blackhole"
       }
     ],
-    "remarks": "🇫🇷🏳️ 2.3 - Франция 0/50.00 GB"
+    "remarks": "🇫🇷🏳️ 2.3 - Франция 15.68/50.00 GB"
   },
   {
     "dns": {
@@ -1261,7 +1261,7 @@
         "protocol": "blackhole"
       }
     ],
-    "remarks": "🇧🇬🏳️ 2.4 - Болгария 0/50.00 GB"
+    "remarks": "🇧🇬🏳️ 2.4 - Болгария 15.68/50.00 GB"
   },
   {
     "dns": {
@@ -1379,7 +1379,7 @@
         "protocol": "blackhole"
       }
     ],
-    "remarks": "🇷🇺🏳️ 3 - Россия 0/50.00 GB"
+    "remarks": "🇷🇺🏳️ 3 - Россия 15.68/50.00 GB"
   },
   {
     "dns": {
@@ -1478,7 +1478,7 @@
         "protocol": "blackhole"
       }
     ],
-    "remarks": "🇳🇱🏳️ 3.1 - Нидерланды 0/50.00 GB"
+    "remarks": "🇳🇱🏳️ 3.1 - Нидерланды 15.68/50.00 GB"
   },
   {
     "dns": {
@@ -1577,7 +1577,7 @@
         "protocol": "blackhole"
       }
     ],
-    "remarks": "🇵🇱🏳️ 3.2 - Польша 0/50.00 GB"
+    "remarks": "🇵🇱🏳️ 3.2 - Польша 15.68/50.00 GB"
   },
   {
     "dns": {
@@ -1676,7 +1676,7 @@
         "protocol": "blackhole"
       }
     ],
-    "remarks": "🇺🇸🏳️ 3.3 - США 0/50.00 GB"
+    "remarks": "🇺🇸🏳️ 3.3 - США 15.68/50.00 GB"
   },
   {
     "dns": {
@@ -1775,7 +1775,7 @@
         "protocol": "blackhole"
       }
     ],
-    "remarks": "🇧🇬🏳️ 3.4 - Болгария 0/50.00 GB"
+    "remarks": "🇧🇬🏳️ 3.4 - Болгария 15.68/50.00 GB"
   },
   {
     "dns": {
@@ -1893,7 +1893,7 @@
         "protocol": "blackhole"
       }
     ],
-    "remarks": "🇫🇷🏳️ 3.6 - Франция 0/50.00 GB"
+    "remarks": "🇫🇷🏳️ 3.6 - Франция 15.68/50.00 GB"
   },
   {
     "dns": {
@@ -2053,7 +2053,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "31.59.81.86",
+              "address": "187.54.1.194",
               "port": 3746,
               "users": [
                 {
@@ -2152,7 +2152,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "31.59.86.21",
+              "address": "31.59.86.87",
               "port": 3746,
               "users": [
                 {
@@ -2251,7 +2251,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "153.52.146.61",
+              "address": "31.59.83.15",
               "port": 3746,
               "users": [
                 {
@@ -2548,7 +2548,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "83.98.139.123",
+              "address": "83.98.132.124",
               "port": 3746,
               "users": [
                 {
@@ -2665,7 +2665,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "187.54.7.124",
+              "address": "187.54.7.81",
               "port": 443,
               "users": [
                 {
@@ -2899,7 +2899,106 @@
         "settings": {
           "vnext": [
             {
-              "address": "187.54.12.122",
+              "address": "204.115.16.42",
+              "port": 443,
+              "users": [
+                {
+                  "id": "beaf1f6a-7966-4930-af05-026ad08fa41a",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "tcpSettings": {
+            "header": {
+              "type": "none"
+            }
+          },
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "orion-5c7.static-s3.org",
+            "publicKey": "oVPc-eN3ibrWYbwC2Ha3XW5yEzkSwRLa89aT8odPrmw",
+            "shortId": "99d8fb9ccc450950",
+            "spiderX": "/",
+            "fingerprint": "edge"
+          }
+        }
+      },
+      {
+        "tag": "direct",
+        "protocol": "freedom"
+      },
+      {
+        "tag": "block",
+        "protocol": "blackhole"
+      }
+    ],
+    "remarks": "🇯🇵 Япония"
+  },
+  {
+    "dns": {
+      "servers": [
+        "1.1.1.1",
+        "1.0.0.1"
+      ],
+      "queryStrategy": "UseIP"
+    },
+    "routing": {
+      "rules": [],
+      "domainMatcher": "hybrid",
+      "domainStrategy": "IPIfNonMatch"
+    },
+    "inbounds": [
+      {
+        "tag": "socks",
+        "port": 10808,
+        "listen": "127.0.0.1",
+        "protocol": "socks",
+        "settings": {
+          "udp": true,
+          "auth": "noauth"
+        },
+        "sniffing": {
+          "enabled": true,
+          "routeOnly": false,
+          "destOverride": [
+            "http",
+            "tls",
+            "quic"
+          ]
+        }
+      },
+      {
+        "tag": "http",
+        "port": 10809,
+        "listen": "127.0.0.1",
+        "protocol": "http",
+        "settings": {
+          "allowTransparent": false
+        },
+        "sniffing": {
+          "enabled": true,
+          "routeOnly": false,
+          "destOverride": [
+            "http",
+            "tls",
+            "quic"
+          ]
+        }
+      }
+    ],
+    "outbounds": [
+      {
+        "tag": "proxy",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "187.54.11.124",
               "port": 443,
               "users": [
                 {
@@ -3016,7 +3115,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "217.60.148.149",
+              "address": "217.60.148.150",
               "port": 443,
               "users": [
                 {
